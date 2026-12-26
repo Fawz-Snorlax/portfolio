@@ -32,4 +32,4 @@ Kalau kamu mau belajar Rust sambil memodifikasi portofolio ini, coba pelajari ur
 ## Ide Latihan Mandiri Berikutnya
 - Tambahkan tombol **Dark / Light Mode** dengan `signal` baru di `Navbar` / `App`.
 - Tambahkan halaman/komponen **Rust Learning Log** untuk mencatat progres belajar Rust kamu tiap minggu.
-- Deploy gratis ke **GitHub Pages** menggunakan GitHub Actions (`trunk build --release --public-url /portfolio-rust/`).
+- Deploy gratis ke **GitHub Pages** menggunakan GitHub Actions (`trunk build --release --public-url /portfolio/`).
