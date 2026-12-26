@@ -36,7 +36,7 @@ pub fn About() -> impl IntoView {
                         <p class="about-text">{PROFILE.about}</p>
                         <div class="rust-note">
                             <strong>"Kenapa Rust?"</strong>
-                            " Halaman ini ditulis 100% dalam Rust dengan framework "
+                            " Logika frontend halaman ini ditulis dalam Rust dengan framework "
                             <code>"Leptos"</code>
                             " dan dikompilasi ke WebAssembly — jadi tidak ada satu baris JavaScript pun yang ditulis manual."
                         </div>

@@ -99,7 +99,7 @@ pub const PROFILE: Profile = Profile {
     projects: &[
         Project {
             title: "Portfolio Rust (WASM)",
-            description: "Website portofolio pribadi yang dibangun 100% dengan Rust, framework Leptos, dan WebAssembly untuk belajar pemrograman frontend modern di Rust.",
+            description: "Website portofolio pribadi dengan logika frontend Rust (tanpa JavaScript manual), framework Leptos, WebAssembly, dan CSS untuk belajar pemrograman frontend modern di Rust.",
             tech: &["Rust", "Leptos", "WebAssembly", "CSS"],
             github_url: "https://github.com/Fawz-Snorlax/portfolio",
             demo_url: Some("https://fawz-snorlax.github.io/portfolio/"),

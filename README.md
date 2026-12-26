@@ -1,6 +1,8 @@
 # Portfolio Rust — Fawaz Hanan
 
-Website portofolio pribadi yang dibangun **100% dengan Rust**, framework **Leptos (CSR)**, dan **WebAssembly (WASM)** menggunakan **Trunk**.
+Website portofolio pribadi dengan logika frontend yang ditulis menggunakan **Rust** (tanpa JavaScript manual), framework **Leptos (CSR)**, **WebAssembly (WASM)**, serta **HTML/CSS**, dan dibundle menggunakan **Trunk**.
+
+Live demo: [fawz-snorlax.github.io/portfolio](https://fawz-snorlax.github.io/portfolio/)
 
 ## Cara Menjalankan (Development)
 
@@ -32,4 +34,4 @@ Kalau kamu mau belajar Rust sambil memodifikasi portofolio ini, coba pelajari ur
 ## Ide Latihan Mandiri Berikutnya
 - Tambahkan tombol **Dark / Light Mode** dengan `signal` baru di `Navbar` / `App`.
 - Tambahkan halaman/komponen **Rust Learning Log** untuk mencatat progres belajar Rust kamu tiap minggu.
-- Deploy gratis ke **GitHub Pages** menggunakan GitHub Actions (`trunk build --release --public-url /portfolio/`).
+- ~~Deploy gratis ke **GitHub Pages** menggunakan GitHub Actions (`trunk build --release --public-url /portfolio/`).~~ *(Sudah aktif via `.github/workflows/deploy.yml`)*
