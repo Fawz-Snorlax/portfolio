@@ -361,6 +361,22 @@ code,
 }
 
 /* Projects */
+.featured-card {
+  border-color: var(--border-accent);
+}
+
+.project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.project-top .project-title {
+  margin-bottom: 0;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));

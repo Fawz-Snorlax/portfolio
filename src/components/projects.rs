@@ -55,12 +55,19 @@ pub fn Projects() -> impl IntoView {
                             .into_iter()
                             .map(|project| {
                                 view! {
-                                    <article class="card project-card">
+                                    <article
+                                    class="card project-card"
+                                    class:featured-card=project.featured
+                                    >
                                         <div>
-                                            <h3 class="project-title">{project.title}</h3>
+                                            <div class="project-top">
+                                                <h3 class="project-title">{project.title}</h3>
+                                                {project.featured.then(|| view! { 
+                                                    <span class="brand-badge mono">"Unggulan"</span>
+                                                })}
+                                                </div>
                                             <p class="project-desc">{project.description}</p>
                                         </div>
-
                                         <div>
                                             <div class="tech-tags">
                                                 {project
