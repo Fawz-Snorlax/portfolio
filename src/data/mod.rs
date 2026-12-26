@@ -11,15 +11,17 @@ pub enum SkillCategory {
     Web,
     Systems,
     Tools,
+    Hardware,
 }
 
 impl SkillCategory {
     /// Daftar semua tab filter yang ditampilkan di UI
-    pub const ALL: [SkillCategory; 4] = [
+    pub const ALL: [SkillCategory; 5] = [
         SkillCategory::Semua,
         SkillCategory::Web,
         SkillCategory::Systems,
         SkillCategory::Tools,
+        SkillCategory::Hardware,
     ];
 
     /// Label teks untuk tiap varian enum (contoh penggunaan `match`)
@@ -29,6 +31,7 @@ impl SkillCategory {
             SkillCategory::Web => "Web",
             SkillCategory::Systems => "Systems & Embedded",
             SkillCategory::Tools => "Database & Tools",
+            SkillCategory::Hardware => "Hardware & IoT",
         }
     }
 }
@@ -47,6 +50,7 @@ pub struct Project {
     pub tech: &'static [&'static str],
     pub github_url: &'static str,
     pub demo_url: Option<&'static str>,
+    pub featured: bool,
 }
 
 #[derive(Clone, PartialEq)]
@@ -86,7 +90,8 @@ pub const PROFILE: Profile = Profile {
         Skill { name: "Tailwind CSS", category: SkillCategory::Web, highlight: false },
         Skill { name: "C++", category: SkillCategory::Systems, highlight: false },
         Skill { name: "Java", category: SkillCategory::Systems, highlight: false },
-        Skill { name: "ESP-32 & Arduino", category: SkillCategory::Systems, highlight: false },
+        Skill { name: "ESP-32 & Arduino", category: SkillCategory::Hardware, highlight: false },
+        Skill { name: "PLC & Robotics", category: SkillCategory::Hardware, highlight: false },
         Skill { name: "MySQL", category: SkillCategory::Tools, highlight: false },
         Skill { name: "Git & GitHub", category: SkillCategory::Tools, highlight: false },
         Skill { name: "Linux", category: SkillCategory::Tools, highlight: false },
@@ -97,7 +102,8 @@ pub const PROFILE: Profile = Profile {
             description: "Website portofolio pribadi yang dibangun 100% dengan Rust, framework Leptos, dan WebAssembly untuk belajar pemrograman frontend modern di Rust.",
             tech: &["Rust", "Leptos", "WebAssembly", "CSS"],
             github_url: "https://github.com/Fawz-Snorlax",
-            demo_url: None,
+            demo_url: Some("https://github.com/Fawz-Snorlax"),
+            featured: true,
         },
         Project {
             title: "Website Portofolio (React)",
@@ -105,6 +111,7 @@ pub const PROFILE: Profile = Profile {
             tech: &["React", "TypeScript", "Tailwind CSS"],
             github_url: "https://github.com/Fawz-Snorlax/portfolio",
             demo_url: None,
+            featured: false,
         },
         Project {
             title: "Catatan Tugas Kuliah",
@@ -112,6 +119,7 @@ pub const PROFILE: Profile = Profile {
             tech: &["Rust", "TypeScript"],
             github_url: "https://github.com/Fawz-Snorlax",
             demo_url: None,
+            featured: false,
         },
     ],
     education: &[
